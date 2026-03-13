@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_shield",
+    "name":  "Shield",
+    "description":  "Reaction. +5 AC until start of your next turn. Immune to Magic Missile.",
+    "level":  1,
+    "type":  "spell",
+    "acBonus":  5,
+    "school":  "Abjuration"
+}

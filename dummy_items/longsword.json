@@ -1,0 +1,8 @@
+{
+    "id": "item_longsword",
+    "name": "Longsword",
+    "type": "weapon",
+    "damage": "1d8 slashing",
+    "properties": ["Versatile"],
+    "equipped": false
+}

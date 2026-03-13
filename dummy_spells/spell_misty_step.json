@@ -1,0 +1,8 @@
+﻿{
+    "id":  "spell_misty_step",
+    "name":  "Misty Step",
+    "description":  "Bonus action. Teleport up to 30 ft to an unoccupied space you can see.",
+    "level":  2,
+    "type":  "spell",
+    "school":  "Conjuration"
+}

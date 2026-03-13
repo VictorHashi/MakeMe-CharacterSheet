@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D Character Sheet</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header Controls -->
+        <header class="top-nav glass-panel">
+            <div class="character-identity">
+                <input type="text" id="char-name" placeholder="Character Name" class="char-input header-title"
+                    value="Hero Name">
+                <div class="sub-identity">
+                    <input type="text" id="char-race" placeholder="Race" class="char-input" value="Human">
+                    <div class="xp-container">
+                        <span class="xp-label">XP</span>
+                        <input type="number" id="char-xp" class="char-input xp-input" value="0">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Top Tab Navigation -->
+        <nav class="top-tab-nav" id="top-tab-nav">
+            <div class="tab-nav-inner">
+                <button class="tab-btn active" id="tab-sheet" data-view="sheet">
+                    <i class="fa-solid fa-scroll"></i>
+                    Sheet
+                </button>
+                <button class="tab-btn" id="tab-spells" data-view="spells">
+                    <i class="fa-solid fa-hat-wizard"></i>
+                    Spells
+                </button>
+            </div>
+        </nav>
+
+        <main class="main-layout layout-sheet" id="view-sheet">
+
+            <!-- Left: Attributes -->
+            <aside class="attributes-panel glass-panel" id="panel-attributes">
+                <h3 class="panel-title">Attributes</h3>
+                <div class="attr-grid" id="attributes-container">
+                    <!-- Attributes will be rendered here by JS -->
+                </div>
+
+                <div class="proficiencies-section">
+                    <h3 class="panel-title sub-title">Proficiencies</h3>
+                    <div class="proficiencies-list" id="proficiencies-list">
+                        <!-- Proficiencies will be rendered here by JS -->
+                        <span class="empty-proficiencies">None</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Center: Core Combat & Allocated Items -->
+            <section class="core-sheet" id="panel-sheet">
+
+                <!-- Combat Stats Grid -->
+                <div class="combat-stats glass-panel">
+                    <div class="stat-box primary-stat">
+                        <span class="stat-label">Armor Class</span>
+                        <div class="stat-value" id="ac-value">10</div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Initiative</span>
+                        <div class="stat-value" id="initiative-value">+0</div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Speed</span>
+                        <input type="number" id="speed-value" class="stat-input" value="30">
+                    </div>
+                    <div class="hp-box">
+                        <div class="hp-header">
+                            <span class="stat-label">Hit Points</span>
+                            <div class="hp-inputs">
+                                <input type="number" id="hp-current" class="hp-input" value="10">
+                                <span>/</span>
+                                <input type="number" id="hp-max" class="hp-input" value="10" readonly>
+                            </div>
+                        </div>
+                        <div class="hp-bar-container">
+                            <div class="hp-bar" id="hp-bar"></div>
+                        </div>
+                    </div>
+                    <div class="hp-box">
+                        <div class="hp-header">
+                            <span class="stat-label">Hit Dice (<span id="hd-type">d6</span>)</span>
+                            <div class="hp-inputs">
+                                <input type="number" id="hd-current" class="hp-input" value="1">
+                                <span>/</span>
+                                <input type="number" id="hd-max" class="hp-input" value="1" readonly>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Abilities & Feats -->
+                <div class="abilities-panel glass-panel">
+                    <div class="panel-header">
+                        <h3 class="panel-title">Active Abilities & Feats</h3>
+                        <span class="badge" id="abilities-count">0 items</span>
+                    </div>
+                    <div class="drop-zone" id="abilities-zone">
+                        <div class="empty-state">
+                            <i class="fa-solid fa-star"></i>
+                            <p>Drag feats or class features here</p>
+                        </div>
+                        <div class="item-list abilities-list" id="abilities-list"></div>
+                    </div>
+                </div>
+
+                <!-- Allocated Items -->
+                <div class="inventory-panel glass-panel">
+                    <div class="panel-header">
+                        <h3 class="panel-title">Inventory & Equipped Items</h3>
+                        <span class="badge" id="allocated-count">0 items</span>
+                    </div>
+                    <div class="drop-zone" id="allocated-zone">
+                        <div class="empty-state">
+                            <i class="fa-solid fa-box-open"></i>
+                            <p>Drag items here to equip or add to inventory</p>
+                        </div>
+                        <div class="item-list" id="allocated-list"></div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Right: Available Items from Folder -->
+            <aside class="available-items-panel glass-panel" id="panel-resources">
+                <div class="panel-header">
+                    <h3 class="panel-title">Available Resources</h3>
+                    <span class="badge accent-badge" id="available-count">0 loaded</span>
+                </div>
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="item-search" placeholder="Search items...">
+                </div>
+                <div class="drop-zone" id="available-zone">
+                    <div class="empty-state" id="available-empty">
+                        <i class="fa-solid fa-folder-plus"></i>
+                        <p>Click "Load File/Folder" below to select JSON items.</p>
+                    </div>
+                    <div class="item-list" id="available-list"></div>
+                </div>
+            </aside>
+
+        </main>
+
+        <main class="main-layout layout-spells" id="view-spells" style="display:none;">
+
+            <!-- Left: Available Spells grouped by level -->
+            <aside class="spells-source-panel glass-panel">
+                <div class="panel-header">
+                    <h3 class="panel-title">Available Spells</h3>
+                    <span class="badge badge-magic" id="spells-source-count">0 loaded</span>
+                </div>
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="spell-search" placeholder="Search spells...">
+                </div>
+                <!-- JS renders grouped-by-level sections here -->
+                <div class="spells-by-level-scroll" id="spells-source-container">
+                    <div class="empty-state spell-empty-global" id="spells-source-empty">
+                        <i class="fa-solid fa-book-open"></i>
+                        <p>Load spell JSON files to see them here.</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Center: Spell Management with per-level drop zones -->
+            <section class="spells-panel glass-panel" id="panel-spells">
+                <div class="panel-header">
+                    <h3 class="panel-title">Spell Management</h3>
+                    <span class="badge badge-magic" id="spells-count">0 spells</span>
+                </div>
+                <!-- JS renders per-level sections here -->
+                <div class="spells-by-level-scroll" id="spells-management-container">
+                    <div class="empty-state spell-empty-global" id="spells-mgmt-empty">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                        <p>Drag spells here from the left panel</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Right: Spell Slot Tracker (Levels 1-9) -->
+            <aside class="spells-slots-panel glass-panel">
+                <div class="panel-header">
+                    <h3 class="panel-title">Spell Slots</h3>
+                </div>
+                <div id="spell-slots-tracker" class="spell-slots-tracker">
+                    <!-- Rendered by JS -->
+                </div>
+            </aside>
+
+
+        </main>
+    </div>
+
+    <!-- Bottom Controls (Fixed at bottom) -->
+    <div class="bottom-controls glass-panel">
+        <label for="folder-input" class="btn accent btn-icon-only" title="Load Folder">
+            <i class="fa-solid fa-folder-open"></i> <span class="btn-text-hide">Load Folder</span>
+            <input type="file" id="folder-input" webkitdirectory directory multiple style="display: none;">
+        </label>
+        <label for="file-input" class="btn secondary btn-icon-only" title="Load Files">
+            <i class="fa-solid fa-file-code"></i> <span class="btn-text-hide">Load Files</span>
+            <input type="file" id="file-input" multiple accept=".json" style="display: none;">
+        </label>
+        <div class="divider"></div>
+        <button id="btn-import" class="btn primary btn-icon-only" title="Import Sheet">
+            <i class="fa-solid fa-file-import"></i> <span class="btn-text-hide">Import</span>
+        </button>
+        <button id="btn-export" class="btn secondary btn-icon-only" title="Export Sheet">
+            <i class="fa-solid fa-file-export"></i> <span class="btn-text-hide">Export</span>
+        </button>
+    </div>
+
+    <!-- Hidden file input for Import -->
+    <input type="file" id="import-input" accept=".json" style="display: none;">
+
+    <script src="app.js"></script>
+</body>
+
+</html>

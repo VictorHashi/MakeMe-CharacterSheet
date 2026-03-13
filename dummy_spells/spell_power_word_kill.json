@@ -1,0 +1,8 @@
+﻿{
+    "id":  "spell_power_word_kill",
+    "name":  "Power Word Kill",
+    "description":  "Say a word of power. Target with 100 HP or fewer dies instantly. No save.",
+    "level":  9,
+    "type":  "spell",
+    "school":  "Enchantment"
+}

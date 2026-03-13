@@ -1,0 +1,8 @@
+{
+    "id": "item_chainmail",
+    "name": "Chain Mail",
+    "type": "armor",
+    "ac": 16,
+    "dexCaps": 0,
+    "equipped": false
+}

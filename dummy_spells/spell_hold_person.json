@@ -1,0 +1,8 @@
+﻿{
+    "id":  "spell_hold_person",
+    "name":  "Hold Person",
+    "description":  "Paralyze a humanoid. WIS save or paralyzed for 1 minute.",
+    "level":  2,
+    "type":  "spell",
+    "school":  "Enchantment"
+}

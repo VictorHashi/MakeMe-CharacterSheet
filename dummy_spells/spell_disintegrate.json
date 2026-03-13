@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_disintegrate",
+    "name":  "Disintegrate",
+    "description":  "DEX save or take 10d6+40 force damage. Reduced to 0 HP = turned to ash.",
+    "level":  6,
+    "type":  "spell",
+    "damage":  "10d6+40 Force",
+    "school":  "Transmutation"
+}

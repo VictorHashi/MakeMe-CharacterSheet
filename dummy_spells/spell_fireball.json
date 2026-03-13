@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_fireball",
+    "name":  "Fireball",
+    "description":  "20ft radius explosion. DEX save or take 8d6 fire damage.",
+    "level":  3,
+    "type":  "spell",
+    "damage":  "8d6 Fire",
+    "school":  "Evocation"
+}

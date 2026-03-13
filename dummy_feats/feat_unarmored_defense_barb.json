@@ -1,0 +1,14 @@
+{
+    "id": "feat_barbarian_unarmored_defense",
+    "name": "Unarmored Defense (Barbarian)",
+    "type": "class_feature",
+    "ac_calculation": {
+        "base": 10,
+        "add_attributes": [
+            "dex",
+            "con"
+        ],
+        "requires_no_armor": true,
+        "requires_no_shield": false
+    }
+}

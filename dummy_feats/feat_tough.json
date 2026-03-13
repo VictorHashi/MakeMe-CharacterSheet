@@ -1,0 +1,9 @@
+{
+    "id": "feat_tough_5e",
+    "name": "Tough (5e)",
+    "type": "feat",
+    "cost": 500,
+    "description": "Your hit point maximum increases by an amount equal to twice your level when you gain this feat.",
+    "hpBonusPerLevel": 2,
+    "equipped": false
+}

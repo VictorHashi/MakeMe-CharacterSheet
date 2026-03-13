@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_cure_wounds",
+    "name":  "Cure Wounds",
+    "description":  "Heal a creature you touch for 1d8 + spellcasting modifier HP.",
+    "level":  1,
+    "type":  "spell",
+    "damage":  "1d8 Heal",
+    "school":  "Evocation"
+}

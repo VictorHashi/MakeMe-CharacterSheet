@@ -1,0 +1,13 @@
+{
+    "id": "feat_d10_hit_dice",
+    "name": "Fighter Training",
+    "type": "feat",
+    "description": "Increases Hit Dice size to d10, adds +2 hit dice, and grants proficiencies in Athletics and Survival.",
+    "hitDiceCount": 2,
+    "hitDiceType": 10,
+    "proficiencies": [
+        "Athletics",
+        "Survival"
+    ],
+    "equipped": false
+}

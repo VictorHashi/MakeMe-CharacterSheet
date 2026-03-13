@@ -1,0 +1,7 @@
+{
+    "id": "item_ring_protection",
+    "name": "Ring of Protection",
+    "type": "ring",
+    "acBonus": 1,
+    "equipped": false
+}

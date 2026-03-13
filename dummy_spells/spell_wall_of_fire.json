@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_wall_of_fire",
+    "name":  "Wall of Fire",
+    "description":  "60ft long wall of fire. 5d8 fire damage to creatures that enter or start turn near it.",
+    "level":  4,
+    "type":  "spell",
+    "damage":  "5d8 Fire",
+    "school":  "Evocation"
+}

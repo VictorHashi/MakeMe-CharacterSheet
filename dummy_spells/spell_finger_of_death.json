@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_finger_of_death",
+    "name":  "Finger of Death",
+    "description":  "CON save or take 7d8+30 necrotic. Killed humanoids rise as zombies.",
+    "level":  7,
+    "type":  "spell",
+    "damage":  "7d8+30 Necrotic",
+    "school":  "Necromancy"
+}

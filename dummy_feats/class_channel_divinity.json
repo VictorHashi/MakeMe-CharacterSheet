@@ -1,0 +1,12 @@
+{
+    "id": "class_channel_divinity",
+    "name": "Channel Divinity",
+    "type": "class_feature",
+    "cost": 0,
+    "resources": {
+        "name": "Uses",
+        "max": 2,
+        "current": 2
+    },
+    "equipped": false
+}

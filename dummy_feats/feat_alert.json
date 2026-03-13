@@ -1,0 +1,8 @@
+{
+    "id": "feat_alert_5e",
+    "name": "Alert",
+    "type": "feat",
+    "cost": 300,
+    "description": "Always on the lookout for danger, you gain +5 bonus to initiative, can't be surprised, and other creatures don't gain advantage on attack rolls against you as a result of being unseen by you.",
+    "equipped": false
+}

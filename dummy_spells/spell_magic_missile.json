@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_magic_missile",
+    "name":  "Magic Missile",
+    "description":  "Auto-hit. Creates 3 darts, each dealing 1d4+1 force damage.",
+    "level":  1,
+    "type":  "spell",
+    "damage":  "3x(1d4+1) Force",
+    "school":  "Evocation"
+}

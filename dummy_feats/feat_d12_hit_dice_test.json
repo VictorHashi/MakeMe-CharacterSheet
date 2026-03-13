@@ -1,0 +1,13 @@
+{
+    "id": "feat_d12_hit_dice",
+    "name": "Barbarian Rage",
+    "type": "feat",
+    "description": "Increases Hit Dice size to d12, adds +1 hit dice, and grants proficiency in Intimidation.",
+    "hitDiceCount": 1,
+    "hitDiceType": 12,
+    "proficiencies": [
+        "Intimidation",
+        "Athletics"
+    ],
+    "equipped": false
+}

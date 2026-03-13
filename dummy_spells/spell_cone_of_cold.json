@@ -1,0 +1,9 @@
+﻿{
+    "id":  "spell_cone_of_cold",
+    "name":  "Cone of Cold",
+    "description":  "60ft cone. CON save or take 8d8 cold damage, half on success.",
+    "level":  5,
+    "type":  "spell",
+    "damage":  "8d8 Cold",
+    "school":  "Evocation"
+}

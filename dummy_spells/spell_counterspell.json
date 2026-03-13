@@ -1,0 +1,8 @@
+﻿{
+    "id":  "spell_counterspell",
+    "name":  "Counterspell",
+    "description":  "Reaction. Interrupt a creature casting a spell of 3rd level or lower.",
+    "level":  3,
+    "type":  "spell",
+    "school":  "Abjuration"
+}

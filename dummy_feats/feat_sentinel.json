@@ -1,0 +1,8 @@
+{
+    "id": "feat_sentinel_5e",
+    "name": "Sentinel",
+    "type": "feat",
+    "cost": 800,
+    "description": "When you hit a creature with an opportunity attack, the creature's speed becomes 0 for the rest of the turn.",
+    "equipped": false
+}

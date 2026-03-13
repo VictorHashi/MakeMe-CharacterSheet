@@ -1,0 +1,12 @@
+{
+    "id": "feature_spell_slots_1",
+    "name": "Level 1 Spell Slots",
+    "type": "class_feature",
+    "cost": 0,
+    "resources": {
+        "name": "Slots",
+        "max": 4,
+        "current": 4
+    },
+    "equipped": false
+}

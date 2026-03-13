@@ -1,0 +1,13 @@
+{
+    "id": "feat_lucky_5e",
+    "name": "Lucky",
+    "type": "feat",
+    "cost": 1000,
+    "resources": {
+        "name": "Luck Points",
+        "max": 3,
+        "current": 3
+    },
+    "description": "You have inexplicable luck that can kick in just when you need it. You have 3 luck points.",
+    "equipped": false
+}

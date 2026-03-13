@@ -1,0 +1,8 @@
+﻿{
+    "id":  "spell_polymorph",
+    "name":  "Polymorph",
+    "description":  "Transform a creature into a beast. WIS save negates.",
+    "level":  4,
+    "type":  "spell",
+    "school":  "Transmutation"
+}
